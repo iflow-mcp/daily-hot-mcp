@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "daily_hot_mcp"
+name = "iflow-mcp_daily-hot-mcp"
 version = "1.6.3"
 description = "🔥 基于 Model Context Protocol (MCP) 协议的全网热点趋势一站式聚合服务"
 readme = "README.md"
